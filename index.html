@@ -68,5 +68,6 @@ form{display:grid;gap:12px;max-width:640px}input,textarea,select{width:100%;back
 <form onsubmit="return false"><input id="f1" placeholder="Company"><input id="f2" placeholder="Product / SKU"><select id="f3"><option>Offset</option><option>Flexo</option><option>Rotogravure</option></select><textarea id="f4" rows="4" placeholder="What is the print issue or risk?"></textarea>
 <div><button class="btn" style="border:0;cursor:pointer" onclick="b(0)">Copy brief</button><button class="btn o" style="cursor:pointer;color:inherit" onclick="b(1)">Download brief</button></div></form>
 <p class="note">Contact: <a href="mailto:graffiti.egy@gmail.com">graffiti.egy@gmail.com</a> | WhatsApp: <a href="https://wa.me/201006703582">+20 100 670 3582</a><br>Location: Regus, Fifth Settlement, New Cairo, Cairo, Egypt</p></section>
+<p class="note"><a href="file-check.html">Print File Check: send us your file, fixed price from 300 EGP</a></p>
 <footer>&copy; 2026 Graffiti Graphic Studio</footer></div>
 <script>function b(d){var t="Company: "+f1.value+"\nSKU: "+f2.value+"\nProcess: "+f3.value+"\nIssue: "+f4.value;if(d){var a=document.createElement("a");a.href="data:text/plain;charset=utf-8,"+encodeURIComponent(t);a.download="print-brief.txt";a.click()}else{navigator.clipboard&&navigator.clipboard.writeText(t)}}</script></body></html>
